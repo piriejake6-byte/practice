@@ -39,6 +39,7 @@ body {
 h1, h2, h3 {
     margin-bottom: 1rem;
     line-height: 1.1;
+    color: var(--color-heading);
 }
 
 h1 {
@@ -210,7 +211,7 @@ a {
     font-weight: 600;
     margin: 1rem 0;
     outline: 0;
-    padding: 2rem 3rem;
+    padding: 2rem 4vw;
     text-align: center;
     text-transform: uppercase;
     white-space: nowrap;
@@ -302,6 +303,7 @@ a {
     border: 0;
     flex-grow: 1;
     padding: 1.5rem 2rem;
+    width: 0;
 }
 
 .input-group .btn {
@@ -640,11 +642,11 @@ a {
 
 .block--skewed-right {
     padding-bottom: calc(var(--padding-vertical) + 4rem);
-    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 80%)
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 90%)
 }
 .block--skewed-left {
     padding-bottom: calc(var(--padding-vertical) + 4rem);
-    clip-path: polygon(0% 0%, 100% 0%, 100% 80%, 0% 100%)
+    clip-path: polygon(0% 0%, 100% 0%, 100% 90%, 0% 100%)
 }
 
 /* Navigation Bar */ 
@@ -741,8 +743,9 @@ a {
 }
 
 .block-domain__prices {
+    color: var(--color-heading);
     display: grid;
-    grid-template-columns: repeat(3,1fr);
+    grid-template-columns: repeat(2,1fr);
     grid-template-rows: repeat(2, 6rem);
     font-size: 2rem;
     font-weight: 600;
@@ -770,7 +773,7 @@ a {
 /* Features */ 
 .feature {
     gap: 4rem 2rem;
-    margin: 12rem;
+    margin: 6rem 0;
 }
 
 .feature:first-of-type {
@@ -788,6 +791,10 @@ a {
 @media screen and (min-width: 768px) {
     .feature:nth-of-type(even) .feature__content {
         order: 2;
+    }
+
+    .feature {
+        margin: 12rem;
     }
 }
 
