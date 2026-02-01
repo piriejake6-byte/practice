@@ -47,6 +47,7 @@ h1 {
 
 h2 {
     font-size: 4rem;
+    color: var(--color-heading);
 }
 
 h3 {
@@ -615,6 +616,7 @@ a {
 
 .block__header {
     text-align: center;
+    margin-bottom: 4rem ;
 }
 
 .block__heading {
